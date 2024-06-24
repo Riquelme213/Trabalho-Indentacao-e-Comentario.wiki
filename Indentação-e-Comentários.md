@@ -46,3 +46,34 @@ Algumas empresas grandes como a Google/Microsoft têm até regras de organizaç�
 NOTA: A indentação na maioria das linguagem de desenvolvimento é apenas uma questão de estética do código, isto é, caso você optar por não realização a indentação e o código estiver correto, o mesmo será compilado/executado sem problemas.
 
 ##### “Qualquer idiota pode escrever código que um computador entenda. Bons programadores escrevem código que humanos podem entender.” MARTIN FOWLER
+
+### 2.3 Boas Práticas de Indentação
+
+- **Consistência:** A consistêcia na indentação é muito importate pois garante a legibilidade e a manutenção do código. Quando nós desenvolvedores seguimos as mesmas regras de indentação, o código torna-se mais fácil de ler e entender. Isso é especialmente importante em projetos colaborativos, pois lá é onde múltiplos desenvolvedores trabalham no mesmo código.
+
+
+- **Espaços vs. Tabs:** Existem duas principais maneiras de fazer a indentação do código: usando espaços ou tabs. A escolha entre espaços e tabs pode afetar a maneira como o código é exibido em diferentes editores de texto e pode ser fonte de conflitos em equipes de desenvolvimento.
+
+
+**Espaços**
+Usar espaços pode garantir que a indentação seja exibida da mesma forma em qualquer editor ou IDE, já que o número de espaços é fixo.
+
+
+**Tabs**
+Tabs: Usar tabs permite que cada desenvolvedor configure o editor para exibir o código com a largura de tabulação que preferir. No entanto, pode levar a inconsistências se os editores não estiverem configurados corretamente.
+
+
+A seguir um exemplo de como você poder configurar a quantidade de espaços você dar utilizando a tecla TAB no Visual Studio Code.
+
+## File > Preferences > Settings
+![Print Tab Size](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/1e918972-c47e-4c14-b328-ea3ee5ef2557)
+
+
+
+
+- **Níveis de Indentação:** Exemplos de como e quando aumentar ou diminuir os níveis de indentação.
+
+
+
+
+#### 2.6 Padrões de Indentações em Diferentes Linguagens
