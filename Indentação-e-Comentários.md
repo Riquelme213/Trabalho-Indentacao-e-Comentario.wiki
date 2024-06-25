@@ -137,7 +137,74 @@ Além dos editores de código, existem ferramentas específicas para linting e f
 
 ### 3. Comentários em Programação
 
-#### 3.4 Boas Práticas de Comentários
+#### 3.1 Conceito de Comentários
+
+Comentários são trechos de texto adicionados ao código-fonte para fornecer explicações ou documentação sobre partes específicas do código. Eles não são executados pelo compilador ou interpretador e são destinados a serem lidos por desenvolvedores humanos para ajudá-los a entender o código.
+
+
+- **Definição** 
+
+Comentários no contexto do "Código Limpo" são usados para documentar o código, explicar decisões de design, fornecer informações sobre o propósito de variáveis, funções ou blocos de código, e para qualquer outro propósito que ajude na compreensão do que o código está fazendo.
+
+#### 3.2 Exemplos de seu Propósito e sua Importância:
+
+- Documentação do Código: Os comentários servem como uma forma de documentação que complementa o código. Eles explicam o porquê por trás das decisões tomadas no desenvolvimento do software.
+
+- Facilitação do Entendimento: Ajudam os desenvolvedores a entenderem mais facilmente o que cada parte do código está fazendo, especialmente em áreas complexas ou que envolvem lógica complicada.
+
+- Manutenção e Evolução: Comentários bem escritos facilitam a manutenção e a evolução do software ao longo do tempo, permitindo que novos desenvolvedores e membros da equipe compreendam rapidamente o que foi implementado e possam fazer modificações com segurança.
+
+- Comunicação Efetiva: Permitem uma comunicação efetiva entre membros da equipe de desenvolvimento, transmitindo informações importantes que não são óbvias apenas pela leitura do código.
+
+#### 3.3 Tipos de Comentários
+
+- Comentários de Linha
+Os comentários de linha são breves e geralmente estão no mesmo nível de abstração do código que estão comentando. Eles são úteis para explicar partes específicas do código que podem não ser imediatamente óbvias.
+
+- Os Comentários de bloco
+Os comentários em blocos são utilizados para adicionar notas ou explicações que abrangem múltiplas linhas de código. Eles são úteis para descrever seções inteiras de código, fornecer informações detalhadas ou explicações mais longas que não cabem em um único comentário de linha. Em diferentes linguagens de programação, os comentários em blocos têm diferentes sintaxes.
+
+- Comentários de Documentação
+Os comentários de documentação são usados para gerar documentação automática a partir do código. Eles são formatados de uma maneira específica para serem processados por ferramentas como JavaDoc em Java ou docstrings em Python. Eles incluem informações sobre o propósito da classe, métodos, parâmetros, tipos de retorno e exceções lançadas.
+Os comentários de documentação são mais formais e estruturados, seguindo convenções específicas da linguagem para que ferramentas de geração de documentação possam processá-los automaticamente e gerar documentação legível para nós humanos.
+
+- *Exemplo de Tipos de Comentários*
+
+**Exemplos:**
+
+##### Exemplo em Python.
+
+```python
+# Este é um comentário de linha em Python
+x = 10  # Atribui o valor 10 à variável x
+
+# Este é um exemplo de comentário de bloco.
+# Pode ser utilizado para explicar um trecho de código
+# ou fornecer detalhes adicionais que não cabem em um comentário de linha.
+# Cada linha do comentário de bloco começa com um símbolo de cerquilha.
+```
+###### Comentários de bloco são utilizados para adicionar explicações mais detalhadas que podem abranger várias linhas. Em Python, eles são criados utilizando # no início de cada linha do bloco de comentários.
+
+
+
+##### Exemplo de Comentários de Documentação em Pyhon.
+
+![Exemplo de DocString Python](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/6cf76a2d-2712-49d8-8697-6c382e868cf3)
+
+
+###### *Comentários de documentação são utilizados para gerar documentação automática do código. Em Python, eles são chamados de docstrings e são criados utilizando três aspas duplas """.*
+
+
+#### Exemplo em Java:
+
+![Print JavaDoc](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/022ce400-e8ff-40d5-83df-7f100df5c0ec)
+
+
+###### Para linguagens de programação, como Java, existem ferramentas como JavaDoc que utilizam comentários de documentação para gerar documentação do código.
+
+
+
+#### 3.5 Boas Práticas de Comentários
 
 - **Clareza e Concisão**
 
