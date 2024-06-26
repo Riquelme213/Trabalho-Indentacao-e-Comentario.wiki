@@ -34,6 +34,7 @@ Basicamente indentar é um termo utilizado para escrever o código do programa d
 
 O exemplo abaixo mostra um código indentado:
 
+
 ![Screenshot_1](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/34b906ca-388f-4aef-b890-6225a96e1bad)
 
 #### 2.2 Qual a sua importância?
@@ -257,12 +258,18 @@ Comentários atualizados ajudam a manter o código legível e compreensível. El
 - *Exemplos de comentários em Java, C, C++:*
 
 **Java**
+
+
 ![Print Comentário Java](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/d6f1eab0-520a-4aa0-bcf4-da4ebcd7220b)
 
 **C/C++***
+
+
 ![Comentário em C](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/8f7793d3-7693-4037-9fc7-61ac5f6f49af)
 
 **JavaScript**
+
+
 ![Print comentário JS](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/213389d7-51bf-4bc5-93bb-e482c72c1936)
 
 ###### *Para se ter práticas boas ao escrever seu código, é importante usar comentários eficazes para melhorar a compreensão e manutenção. Comentários de linha única são ideais para explicações rápidas e diretas. Para descrever seções maiores ou mais complexas do código, utilize comentários em bloco. É essencial que os comentários expliquem o "porquê" do código, fornecendo contexto e justificativa, em vez de apenas descrever o "o quê" está sendo feito, algo que geralmente já é evidente pelo próprio código. Evite comentários redundantes que apenas repetem o que o código já diz, pois isso não agrega valor e pode confundir quem lê.*
@@ -321,6 +328,8 @@ JavaDoc é uma ferramenta padrão para a geração automática de documentação
 
 
 **Exemplo de uso:**
+
+
 ![9ad71034-7a80-4bfc-a6e3-8c5c31cde82e](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/5d2aa1b0-a7c7-40a2-ac43-ead50de8dfc7)
 
 ###### Neste exemplo, os comentários JavaDoc associados ao método soma descrevem os parâmetros (@param) e o valor de retorno (@return), que são então utilizados pelo JavaDoc para gerar documentação detalhada.
@@ -342,6 +351,8 @@ Sphinx é uma ferramenta flexível de documentação utilizada principalmente na
 **Integração com Python:** Integrado com o ecossistema Python, Sphinx é amplamente adotado para documentar bibliotecas, frameworks e projetos Python de todos os tamanhos.
 
 **Exemplo de uso:**
+
+
 ![526b3486-8dd2-40df-ba06-d41c44885a0e](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/5298b4d9-63e0-43e8-8731-146c5fe4fc30)
 
 ###### Neste exemplo, usando reStructuredText, descrevemos a função soma, incluindo detalhes sobre os parâmetros (:param) e o valor de retorno (:return). O Sphinx usa essas informações para gerar documentação estruturada e navegável.
@@ -357,11 +368,13 @@ Sphinx é uma ferramenta flexível de documentação utilizada principalmente na
 
 ###### Neste exemplo a cima o comentário está longe do código o qual descreve.
 
+
 ![99cb5d7f-490a-4cdd-85cb-5653fc57de63](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/2f08cc91-02cc-4973-8cef-11431ab48783)
 
 ###### Neste exemplo a cima existem muitos comentários o que deixa o código confuso.
 
 - Códigos bem comentados:
+
 
 ![a9c16700-31eb-41bd-be91-b7dd1b7375f9](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/ca7d4df4-b334-41ed-b0ea-aafef9c2b985)
 
@@ -379,9 +392,13 @@ Sphinx é uma ferramenta flexível de documentação utilizada principalmente na
 - Uma breve demonstração sobre refatoração de comentários em código.
 
 **Antes da Refatoração**
+
+
 ![cb6888df-02c6-4db4-b617-e5218e035f4f](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/73822d5c-742a-4e61-8ee1-7f981f76900d)
 
 **Depois da Refatoração**
+
+
 ![b94bf901-7e14-4766-902f-482c4d8c45f4](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/64a73701-9e1c-4d00-9551-7a48a4d22701)
 
 * Nesses dois exemplos podemos observar que o comentário acima (# imprime os detalhes) nos indica que a função imprime_divida faz mais do que uma tarefa só, por isso a refatoração é necessária.
