@@ -7,7 +7,7 @@ Este repositório contém o trabalho sobre boas práticas de indentação e come
 3. [Comentários em Programação](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
 4. [Exemplos Práticos](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
 5. [Conclusão](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
-### 1. Introdução
+### 1.0 Introdução
 
 - **Apresentação do Tema:** 
 
@@ -23,7 +23,7 @@ Os comentários são bem comum para ser usados para registrar o histórico de al
 
 Compreender boas práticas de indentação e comentários para melhorar a legibilidade e manutenção do código.
 
-### 2. Indentação de Código
+### 2.0 Indentação de Código
 #### 2.1 Conceito de Indentação
 
 A indentação em Python é a maneira de agrupar comandos em blocos, no console interativo padrão você terá que digitar tab ou espaços para indentar cada linha. 
@@ -123,7 +123,7 @@ O padrão de indentação amplamente utilizado em JavaScript é usar 2 espaços 
 
 ![57d3b1d5-00e6-4b14-bb98-8aa83d5dd538](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/ed058ddc-0ecd-4070-b09c-04eccb495134)
 
-#### 2.4 Ferramentas e Recursos 
+#### 2.5 Ferramentas e Recursos 
 
 **IDEs e Editores de Texto**
 
@@ -135,7 +135,7 @@ Existem várias ferramentas e recursos para ajudar a garantir uma indentação c
 
 Além dos editores de código, existem ferramentas específicas para linting e formatação. Prettier suporta várias linguagens como JavaScript, TypeScript, CSS, HTML e JSON, oferecendo formatação automática do código. ESLint é focado em JavaScript e TypeScript, garantindo conformidade com padrões de estilo específicos. Checkstyle é usado para Java, verificando a conformidade com padrões de estilo de código, incluindo a indentação. Clang-Format suporta C, C++, Java e JavaScript, proporcionando uma ferramenta de formatação configurável.
 
-### 3. Comentários em Programação
+### 3.0 Comentários em Programação
 
 #### 3.1 Conceito de Comentários
 
@@ -204,7 +204,7 @@ x = 10  # Atribui o valor 10 à variável x
 
 
 
-#### 3.5 Boas Práticas de Comentários
+#### 3.4 Boas Práticas de Comentários
 
 - **Clareza e Concisão**
 
@@ -220,7 +220,7 @@ Um código bem comentado é mais claro e legível. Comentários ajudam a explica
 - **Evitar Comentários Desnecessários**
 
 Evite comentários que apenas repetem o que o código já está explicando. Comentários que descrevem o óbvio poluem o código e dificultam a manutenção.
-De acordo com  Robert C. Martin escritor do livro Clear Code, "Comentários são desnecessários se o código está bem escrito. Clareza e legibilidade deve estar na linha de código e não nos comentários."
+De acordo com  Robert C. Martin escritor do livro Clean Code, "Comentários são desnecessários se o código está bem escrito. Clareza e legibilidade deve estar na linha de código e não nos comentários."
 
 
 Por este motivo também nós evitamos comentários que apenas repetem o que o código já está explicando. Comentários que descrevem o óbvio poluem o código e dificultam a manutenção.
@@ -250,4 +250,166 @@ Em projetos de equipe, comentários atualizados são essenciais para uma comunic
 **Melhorar a Legibilidade:**
 
 Comentários atualizados ajudam a manter o código legível e compreensível. Eles fornecem contexto e explicações para trechos complexos, tornando o código mais acessível a todos os desenvolvedores, independentemente de seu nível de familiaridade com a base de código.
+
+
+#### 3.5 Comentários em Diferentes Linguagens
+
+- *Exemplos de comentários em Java, C, C++:*
+
+**Java**
+![Print Comentário Java](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/d6f1eab0-520a-4aa0-bcf4-da4ebcd7220b)
+
+**C/C++***
+![Comentário em C](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/8f7793d3-7693-4037-9fc7-61ac5f6f49af)
+
+**JavaScript**
+![Print comentário JS](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/213389d7-51bf-4bc5-93bb-e482c72c1936)
+
+###### *Para se ter práticas boas ao escrever seu código, é importante usar comentários eficazes para melhorar a compreensão e manutenção. Comentários de linha única são ideais para explicações rápidas e diretas. Para descrever seções maiores ou mais complexas do código, utilize comentários em bloco. É essencial que os comentários expliquem o "porquê" do código, fornecendo contexto e justificativa, em vez de apenas descrever o "o quê" está sendo feito, algo que geralmente já é evidente pelo próprio código. Evite comentários redundantes que apenas repetem o que o código já diz, pois isso não agrega valor e pode confundir quem lê.*
+
+### 4.0 Explorando Ferramentas e Recursos em Comentários.
+
+#### 4.1 Linters e Analisadores de Código
+
+- **ESLint (JavaScript)**
+
+O ESLint é uma ferramenta de linting para JavaScript que pode ser configurada para verificar não apenas o código, mas também a qualidade e consistência dos comentários.
+
+As funcionalidades para Comentários do ESLint pode ser estendido com plugins e regras personalizadas para garantir que os comentários estejam formatados corretamente, usem linguagem clara e sigam convenções específicas.
+Site - ESLint
+
+- **Pylint (Python)**
+
+O Pylint é um analisador de código estático para Python que não só verifica o código, mas também pode analisar a qualidade dos comentários e docstrings.
+
+As funcionalidades para Comentários do Pylint inclui regras específicas para garantir que os comentários estejam presentes e sigam as convenções de documentação estabelecidas pela comunidade Python.
+Site - Pylint
+
+#### **Como Essas Ferramentas Funcionam?**
+
+ESLint e Pylint são configurados através de arquivos de configuração onde você pode definir quais regras específicas deseja aplicar aos comentários em seu código.
+Ambos os linters podem ser integrados em pipelines de CI/CD para garantir que padrões de comentários sejam mantidos ao longo do desenvolvimento.
+Eles oferecem feedback imediato durante a escrita do código ou como parte do processo de revisão de código, ajudando a manter a qualidade e a consistência dos comentários em um projeto.
+
+#### **Benefícios de Utilizar Linters para Comentários**
+
+Padronização - Garantem que todos os desenvolvedores sigam as mesmas práticas de documentação.
+Qualidade - Ajudam a melhorar a clareza e a precisão dos comentários, facilitando a compreensão do código.
+Manutenção - Facilitam a manutenção do código ao garantir que informações relevantes estejam sempre documentadas de forma adequada.
+Essas ferramentas são essenciais para equipes de desenvolvimento que buscam melhorar a qualidade do código, incluindo a documentação, ao longo do ciclo de vida do projeto.
+
+
+
+
+#### 4.2 Geradores de Documentação
+
+**JavaDoc**
+
+JavaDoc é uma ferramenta padrão para a geração automática de documentação a partir de comentários no código-fonte Java. Ela é essencial para desenvolvedores Java que desejam criar documentação clara e consistente para suas classes, métodos, campos e outros elementos.
+
+
+**Funcionalidades Principais:** Comentários Especiais: Utiliza comentários no estilo /** ... */ antes de classes, métodos, construtores e campos para extrair informações de documentação.
+
+
+**Tags JavaDoc:** Usa tags especiais como @param, @return, @throws, entre outras, para descrever parâmetros, valores de retorno, exceções lançadas e outros detalhes relevantes.
+
+
+**Geração de Documentação:** Produz documentação em formato HTML navegável, que inclui uma tabela de conteúdos, links cruzados entre classes e métodos, e referências úteis para facilitar a navegação.
+
+
+**Integração com IDEs:** Muitos ambientes de desenvolvimento integrado (IDEs) para Java oferecem suporte nativo para JavaDoc, permitindo que os desenvolvedores visualizem e gerem a documentação diretamente na interface do usuário.
+
+
+**Exemplo de uso:**
+![9ad71034-7a80-4bfc-a6e3-8c5c31cde82e](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/5d2aa1b0-a7c7-40a2-ac43-ead50de8dfc7)
+
+###### Neste exemplo, os comentários JavaDoc associados ao método soma descrevem os parâmetros (@param) e o valor de retorno (@return), que são então utilizados pelo JavaDoc para gerar documentação detalhada.
+
+**Sphinx**
+
+Sphinx é uma ferramenta flexível de documentação utilizada principalmente na comunidade Python. Ele permite a criação de documentação estruturada e esteticamente agradável a partir de docstrings no código-fonte, escritas em reStructuredText (reST).
+
+
+**Funcionalidades Principais:** reStructuredText: Utiliza reST para escrever docstrings, que são então compiladas pelo Sphinx em diferentes formatos de saída, como HTML, PDF, ePub, entre outros.
+
+
+**Temas e Personalização:** Oferece suporte a temas personalizáveis para estilizar a aparência da documentação gerada, garantindo uma apresentação profissional e consistente.
+
+
+**Extensibilidade:** Pode ser estendido com plugins e extensões para adicionar funcionalidades adicionais, como integração com diagramas, testes de unidade, entre outros.
+
+
+**Integração com Python:** Integrado com o ecossistema Python, Sphinx é amplamente adotado para documentar bibliotecas, frameworks e projetos Python de todos os tamanhos.
+
+**Exemplo de uso:**
+![526b3486-8dd2-40df-ba06-d41c44885a0e](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/5298b4d9-63e0-43e8-8731-146c5fe4fc30)
+
+###### Neste exemplo, usando reStructuredText, descrevemos a função soma, incluindo detalhes sobre os parâmetros (:param) e o valor de retorno (:return). O Sphinx usa essas informações para gerar documentação estruturada e navegável.
+
+**Após o estudo do nosso grupo recomendamos Tanto JavaDoc quanto Sphinx pois são ferramentas poderosas que automatizam o processo de documentação a partir de comentários no código-fonte. Elas são essenciais para manter a documentação consistente e de alta qualidade em projetos Java e Python, respectivamente, facilitando a compreensão e o uso do código por nós desenvolvedores.**
+
+
+#### 4.3 Exemplos Práticos
+
+- Códigos mal comentados: 
+
+![d21446ce-6a69-4891-923f-5a807a2b50dc](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/6a779d49-da79-4be4-a809-f9c95ade0ddb)
+
+###### Neste exemplo a cima o comentário está longe do código o qual descreve.
+
+![99cb5d7f-490a-4cdd-85cb-5653fc57de63](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/2f08cc91-02cc-4973-8cef-11431ab48783)
+
+###### Neste exemplo a cima existem muitos comentários o que deixa o código confuso.
+
+- Códigos bem comentados:
+
+![a9c16700-31eb-41bd-be91-b7dd1b7375f9](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/ca7d4df4-b334-41ed-b0ea-aafef9c2b985)
+
+###### Neste exemplo a cima o comentário destaca a importância de algo que talvez pareça irrelevante, porém tem sua relevância e necessita ser comentado.
+
+
+![c65d6349-c88d-4e96-8a1d-5d6686d747d5](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/d495abbf-4a47-4870-a4a5-697a179f76a7)
+
+###### Já neste exemplo o comentário explica sobre a consequência que o desenvolvedor que executar este código irá gastar seu tempo e que possa não valer a pena, neste caso, explica porque um caso de teste em particular está desabilitado e serve de aviso.
+
+*Livro: Clean Code*
+
+#### 4.4 Refatoração
+
+- Uma breve demonstração sobre refatoração de comentários em código.
+
+**Antes da Refatoração**
+![cb6888df-02c6-4db4-b617-e5218e035f4f](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/73822d5c-742a-4e61-8ee1-7f981f76900d)
+
+**Depois da Refatoração**
+![b94bf901-7e14-4766-902f-482c4d8c45f4](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/64a73701-9e1c-4d00-9551-7a48a4d22701)
+
+* Nesses dois exemplos podemos observar que o comentário acima (# imprime os detalhes) nos indica que a função imprime_divida faz mais do que uma tarefa só, por isso a refatoração é necessária.
+
+
+### 5.0 Conclusão
+
+
+#### 5.1  Resumo dos Pontos Principais
+
+
+#### 5.2 Livros para Sugestão:
+
+- ** "O livro Código Limpo: Habilidades Práticas do Agile Software - MARTIN, Robert."**
+
+Este livro foca em práticas e princípios para escrever código limpo e de fácil manutenção. Ele cobre temas como a importância de nomes claros, simplicidade, refatoração, testes e boas práticas de design. Ideal para desenvolvedores que desejam melhorar a qualidade do seu código e seguir metodologias ágeis.
+
+- ** "Arquitetura Limpa: o Guia do Artesão Para Estrutura e Design de Software - Kevlin Henney."**
+
+Embora frequentemente atribuído a Robert C. Martin, este livro é na verdade escrito por Martin e não por Kevlin Henney. Ele explora princípios de arquitetura de software, discutindo como estruturar sistemas de maneira que sejam robustos, escaláveis e de fácil manutenção. Aborda temas como a separação de preocupações, design orientado a componentes e padrões de arquitetura.
+
+
+- ** "Entendendo Algoritmos: Um Guia Ilustrado Para Programadores e Outros Curiosos - Aditya BhargavaAditya Bhargava"** 
+
+Este livro oferece uma introdução acessível e visual aos algoritmos. Utilizando diagramas e ilustrações, explica conceitos complexos de maneira simples e prática, tornando-se uma excelente leitura para programadores iniciantes e curiosos que desejam compreender melhor como algoritmos funcionam e como aplicá-los em suas próprias soluções de software.
+
+
+
+
+
 
