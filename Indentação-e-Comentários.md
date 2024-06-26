@@ -2,11 +2,20 @@
 ## Descrição
 Este repositório contém o trabalho sobre boas práticas de indentação e comentários em Python, elaborado pelo Grupo 2 da Turma ATT do curso de Desenvolvimento de Sistemas na escola técnica Proz Educação.
 ## 📋 Sumário
-1. [Introdução](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
-2. [Indentação de Código](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
-3. [Comentários em Programação](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
-4. [Exemplos Práticos](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
-5. [Conclusão](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Home/_edit#-sum%C3%A1rio)
+
+1.0 [Introdução](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#1-introdu%C3%A7%C3%A3o)
+
+
+2.0 [Indentação de Código](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#2-indenta%C3%A7ao-de-c%C3%B3digo)
+
+
+3.0 [Comentários em Programação](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#3-coment%C3%A1rios-em-programa%C3%A7%C3%A3o)
+
+
+4.0 [Exemplos Práticos](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#4-exemplos-pr%C3%A1ticos)
+
+5.0 [Conclusão](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#5-conclus%C3%A3o)
+
 ### 1.0 Introdução
 
 - **Apresentação do Tema:** 
@@ -42,7 +51,7 @@ O exemplo abaixo mostra um código indentado:
 
 A indentação é bastante importante. Para pessoas que seguem profissões de programação há que ter em conta que não estamos a trabalhar sozinhos e que outras pessoas poderão ter de via a pegar no nosso trabalho. Quem diz a indentação diz o uso de comentários.
 
-Algumas empresas grandes como a Google/Microsoft têm até regras de organização de código ara diferentes projectos. Estas regras incluem indentação/comentários/organização do código em geral etc.
+Algumas empresas grandes como a Google/Microsoft têm até regras de organização de código ara diferentes projetos. Estas regras incluem indentação/comentários/organização do código em geral etc.
 
 NOTA: A indentação na maioria das linguagem de desenvolvimento é apenas uma questão de estética do código, isto é, caso você optar por não realização a indentação e o código estiver correto, o mesmo será compilado/executado sem problemas.
 
@@ -157,6 +166,9 @@ Comentários no contexto do "Código Limpo" são usados para documentar o códig
 
 - Comunicação Efetiva: Permitem uma comunicação efetiva entre membros da equipe de desenvolvimento, transmitindo informações importantes que não são óbvias apenas pela leitura do código.
 
+###### "Nada pode ser tão útil quanto um comentário bem colocado. Nada consegue amontoar um módulo mais do que comentários dogmáticos e supérfluos. Nada pode ser tão prejudicial quanto um velho comentário mal feito que dissemina mentiras e informações incorretas. - MARTIN, Robert."
+
+
 #### 3.3 Tipos de Comentários
 
 - Comentários de Linha
@@ -212,16 +224,21 @@ x = 10  # Atribui o valor 10 à variável x
 A clareza proporcionada pelos comentários permite que os desenvolvedores compreendam rapidamente o propósito de cada função, método ou algoritmo, economizando tempo e minimizando erros de interpretação.
 Sempre que for ser utilizado os comentários devem ser claros e concisos. O objetivo é facilitar a compreensão do código, evitando ambiguidades e explicações prolixas. Bons comentários explicam o "porquê" de uma solução, especialmente em trechos complexos ou que envolvam decisões de design não óbvias.
 
+###### "Códigos claros e expressivos com poucos comentários são de longe superiores a um amontoado e complexo com muitos comentários. Ao invés de gastar seu tempo criando comentários para explicar a bagunça que você fez, use-o para limpar essa zona. - MARTIN, Robert."
 
 - **Relevância**
 
 Um código bem comentado é mais claro e legível. Comentários ajudam a explicar a lógica por trás de um determinado trecho de código, detalhando a intenção do programador. Isso torna o código mais fácil de entender, mesmo para outros desenvolvedores que possam não estar familiarizados com a parte específica do sistema. Além do mais os Comentários explicam por que certas decisões de design foram tomadas, se esses comentários não são atualizados junto com as mudanças no código, o raciocínio original pode ser perdido, dificultando futuras refatorações ou depurações.
+
+###### "O uso adequado de comentários é compensar nosso fracasso em nos expressar no código. Observe que usei a palavra fracasso. E é isso que eu quis dizer. Comentários são sempre fracassos. Devemos usá-los porque nem sempre encontramos uma forma de nos expressar sem eles, mas seu uso não é motivo para comemoração. - Martin, Robert​​."
 
 
 - **Evitar Comentários Desnecessários**
 
 Evite comentários que apenas repetem o que o código já está explicando. Comentários que descrevem o óbvio poluem o código e dificultam a manutenção.
 De acordo com  Robert C. Martin escritor do livro Clean Code, "Comentários são desnecessários se o código está bem escrito. Clareza e legibilidade deve estar na linha de código e não nos comentários."
+
+###### "Se nossas linguagens de programação fossem expressivas o suficiente ou se tivéssemos o talento para manipular com destreza tais linguagens de modo a expressar nossa intenção, não precisaríamos de muitos comentários. - Martin, Robert​​."​​.
 
 
 Por este motivo também nós evitamos comentários que apenas repetem o que o código já está explicando. Comentários que descrevem o óbvio poluem o código e dificultam a manutenção.
@@ -231,7 +248,9 @@ Por este motivo também nós evitamos comentários que apenas repetem o que o c�
 
 - **Atualização dos Comentários**
 
-Manter os comentários atualizados é crucial para a manutenção de um código saudável e compreensível. Comentários desatualizados podem ser mais prejudiciais do que a ausência de comentários, pois podem levar a deixar o código poluido e tendo mal-entendidos sobre o funcionamento atual do código. 
+Manter os comentários atualizados é crucial para a manutenção de um código saudável e compreensível. Comentários desatualizados podem ser mais prejudiciais do que a ausência de comentários, pois podem levar a deixar o código poluído e tendo mal-entendidos sobre o funcionamento atual do código. 
+
+###### "Por que eu não gosto de comentários? Porque eles mentem. Nem sempre, e não intencionalmente, mas é muito comum. Quanto mais antigo um comentário for e quanto mais longe estiver do código o qual ele descreve, mais provável será que esteja errado.- Martin, Robert."
 
 ##### Aqui estão algumas razões específicas para a importância da atualização dos comentários:
 
@@ -304,8 +323,6 @@ Padronização - Garantem que todos os desenvolvedores sigam as mesmas práticas
 Qualidade - Ajudam a melhorar a clareza e a precisão dos comentários, facilitando a compreensão do código.
 Manutenção - Facilitam a manutenção do código ao garantir que informações relevantes estejam sempre documentadas de forma adequada.
 Essas ferramentas são essenciais para equipes de desenvolvimento que buscam melhorar a qualidade do código, incluindo a documentação, ao longo do ciclo de vida do projeto.
-
-
 
 
 #### 4.2 Geradores de Documentação
@@ -425,8 +442,18 @@ Embora frequentemente atribuído a Robert C. Martin, este livro é na verdade es
 
 Este livro oferece uma introdução acessível e visual aos algoritmos. Utilizando diagramas e ilustrações, explica conceitos complexos de maneira simples e prática, tornando-se uma excelente leitura para programadores iniciantes e curiosos que desejam compreender melhor como algoritmos funcionam e como aplicá-los em suas próprias soluções de software.
 
+### 5.3 Recursos Adicionais
+
+- [Documentação Oficial do Python](https://docs.python.org/3/)
+- [Prettier](https://prettier.io/)
+- [ESLint](https://eslint.org/)
+- [Sphinx](https://www.sphinx-doc.org/)
 
 
-
-
-
+## Equipe
+- **Riquelme Ferreira** 
+- **Sara Vitória** 
+- **Vitor Emanuel** 
+- **Miguel Gastaldi** 
+- **Ana Julia** 
+- **Vinicius Rosário** 
