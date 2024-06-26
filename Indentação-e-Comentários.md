@@ -412,16 +412,16 @@ Sphinx é uma ferramenta flexível de documentação utilizada principalmente na
 
 #### 5.2 Livros para Sugestão:
 
-- ** "O livro Código Limpo: Habilidades Práticas do Agile Software - MARTIN, Robert."**
+- **"O livro Código Limpo: Habilidades Práticas do Agile Software - MARTIN, Robert."**
 
 Este livro foca em práticas e princípios para escrever código limpo e de fácil manutenção. Ele cobre temas como a importância de nomes claros, simplicidade, refatoração, testes e boas práticas de design. Ideal para desenvolvedores que desejam melhorar a qualidade do seu código e seguir metodologias ágeis.
 
-- ** "Arquitetura Limpa: o Guia do Artesão Para Estrutura e Design de Software - Kevlin Henney."**
+- **"Arquitetura Limpa: o Guia do Artesão Para Estrutura e Design de Software - Kevlin Henney."**
 
 Embora frequentemente atribuído a Robert C. Martin, este livro é na verdade escrito por Martin e não por Kevlin Henney. Ele explora princípios de arquitetura de software, discutindo como estruturar sistemas de maneira que sejam robustos, escaláveis e de fácil manutenção. Aborda temas como a separação de preocupações, design orientado a componentes e padrões de arquitetura.
 
 
-- ** "Entendendo Algoritmos: Um Guia Ilustrado Para Programadores e Outros Curiosos - Aditya BhargavaAditya Bhargava"** 
+- **"Entendendo Algoritmos: Um Guia Ilustrado Para Programadores e Outros Curiosos - Aditya BhargavaAditya Bhargava"** 
 
 Este livro oferece uma introdução acessível e visual aos algoritmos. Utilizando diagramas e ilustrações, explica conceitos complexos de maneira simples e prática, tornando-se uma excelente leitura para programadores iniciantes e curiosos que desejam compreender melhor como algoritmos funcionam e como aplicá-los em suas próprias soluções de software.
 
