@@ -3,18 +3,18 @@
 Este repositório contém o trabalho sobre boas práticas de indentação e comentários em Python, elaborado pelo Grupo 2 da Turma ATT do curso de Desenvolvimento de Sistemas na escola técnica Proz Educação.
 ## 📋 Sumário
 
-1.0 [Introdução](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#1-introdu%C3%A7%C3%A3o)
+1. Introdução
 
 
-2.0 [Indentação de Código](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#2-indenta%C3%A7ao-de-c%C3%B3digo)
+2. Indentação de Código
+
+3. Comentários em Programação
 
 
-3.0 [Comentários em Programação](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#3-coment%C3%A1rios-em-programa%C3%A7%C3%A3o)
+4. Exemplos Práticos
 
+5. Conclusão
 
-4.0 [Exemplos Práticos](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#4-exemplos-pr%C3%A1ticos)
-
-5.0 [Conclusão](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/wiki/Indenta%C3%A7%C3%A3o-e-Coment%C3%A1rios/_edit#5-conclus%C3%A3o)
 
 ### 1.0 Introdução
 
