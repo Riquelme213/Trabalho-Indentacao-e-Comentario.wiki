@@ -20,10 +20,10 @@ Este repositório contém o trabalho sobre boas práticas de indentação e come
 
 - **Apresentação do Tema:** 
 
-A importância da indentação de código e dos comentários em programação se dar ao fato de que a indentação organiza visualmente o código, tornando mais fácil para os desenvolvedores compreenderem a estrutura e a lógica do programa.
+A importância da indentação de código e dos comentários em programação se dá ao fato de que a indentação organiza visualmente o código, tornando mais fácil para os desenvolvedores compreenderem a estrutura e a lógica do programa.
  Ela ajuda a delinear claramente as diferentes seções de código, como loops, condições e funções, facilitando a compreensão da hierarquia e do fluxo do programa e, outro ponto é que um código bem indentado é mais fácil de modificar, pois a estrutura lógica é evidente, reduzindo o risco de introduzir erros ao alterar o código.
 
-E já os comentários explicam partes específicas do código, tornando mais fácil para outros desenvolvedores entenderem a lógica e a finalidade de certas implementações, além de facilitar nossas revisões pois eles nos ajudam na revisão de código, fornecendo contexto e explicações adicionais para os revisores.
+E já os comentários explicam partes específicas do código, tornando mais fácil para outros desenvolvedores entenderem a lógica e a finalidade de certas implementações, além de facilitar nossas revisões, pois eles nos ajudam fornecendo contexto e explicações adicionais para os revisores.
 Os comentários são bem comum para ser usados para registrar o histórico de alterações e as razões para determinadas mudanças no código, em projetos colaborativos, os comentários servem como um meio de comunicação entre os desenvolvedores, ajudando a coordenar esforços e esclarecer dúvidas e eles também ajudam a lembrar os desenvolvedores das funcionalidades e propósitos do código, facilitando a atualização e a manutenção do software.
 
 
@@ -84,7 +84,7 @@ A seguir um exemplo de como você poder configurar a quantidade de espaços voc�
 
 
 
-- **Níveis de Indentação:** A correta utilização dos níveis de indentação ajuda a definir a estrutura lógica do código, tornando-o mais fácil de entender e seguir o fluxo do programa. Para melhorar as boas práticas, nós programadorores podemos manter as funções e métodos curtos, evitando níveis profundos de indentação. Podemos considerar que  a refatoração do código é importante se os níveis de indentação se tornarem muito profundos, pois isso pode indicar uma complexidade excessiva.
+- **Níveis de Indentação:** A correta utilização dos níveis de indentação ajuda a definir a estrutura lógica do código, tornando-o mais fácil de entender e seguir o fluxo do programa. Para melhorar as boas práticas, nós programadores podemos manter as funções e métodos curtos, evitando níveis profundos de indentação. Podemos considerar que  a refatoração do código é importante se os níveis de indentação se tornarem muito profundos, pois isso pode indicar uma complexidade excessiva.
 
 
 
@@ -425,6 +425,10 @@ Sphinx é uma ferramenta flexível de documentação utilizada principalmente na
 
 
 #### 5.1  Resumo dos Pontos Principais
+
+A indentação de código tem grande importância para a programação, pois organiza visualmente o código, tornando mais fácil para os desenvolvedores compreenderem a estrutura e a lógica do programa. Ela na maioria das linguagens de desenvolvimento é apenas uma questão de estética do código e existem várias ferramentas e recursos para ajudar a garantir uma indentação consistente em projetos de programação. Há boas práticas de indentação: Consistência e Espaços e Tabs (o tamanho do espaço é fixo e do tab pode variar). 
+
+Os comentários também são muito importantes para o algoritmo, já que explicam partes específicas do código, tornando mais fácil para outros desenvolvedores entenderem a lógica e a finalidade de certas implementações, além de facilitar as revisões. Existem alguns tipos de comentários: os comentários de linha, os comentários de bloco e os comentários de documentação. Além disso, assim como na indentação, existem várias ferramentas e recursos para ajudar a manter a qualidade e a consistência dos comentários em um projeto e, existem boas práticas de comentários: Clareza e Concisão, Relevância, Evitar Comentários Desnecessários e Atualização dos Comentários.
 
 
 #### 5.2 Livros para Sugestão:
