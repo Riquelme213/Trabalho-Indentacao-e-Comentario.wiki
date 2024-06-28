@@ -51,7 +51,7 @@ O exemplo abaixo mostra um código indentado:
 
 A indentação é bastante importante. Para pessoas que seguem profissões de programação há que ter em conta que não estamos a trabalhar sozinhos e que outras pessoas poderão ter de via a pegar no nosso trabalho. Quem diz a indentação diz o uso de comentários.
 
-Algumas empresas grandes como a Google/Microsoft têm até regras de organização de código ara diferentes projetos. Estas regras incluem indentação/comentários/organização do código em geral etc.
+Algumas empresas grandes como a Google/Microsoft têm até regras de organização de código para diferentes projetos. Estas regras incluem indentação/comentários/organização do código em geral etc.
 
 NOTA: A indentação na maioria das linguagem de desenvolvimento é apenas uma questão de estética do código, isto é, caso você optar por não realização a indentação e o código estiver correto, o mesmo será compilado/executado sem problemas.
 
@@ -59,7 +59,7 @@ NOTA: A indentação na maioria das linguagem de desenvolvimento é apenas uma q
 
 ### 2.3 Boas Práticas de Indentação
 
-- **Consistência:** A consistêcia na indentação é muito importate pois garante a legibilidade e a manutenção do código. Quando nós desenvolvedores seguimos as mesmas regras de indentação, o código torna-se mais fácil de ler e entender. Isso é especialmente importante em projetos colaborativos, pois lá é onde múltiplos desenvolvedores trabalham no mesmo código.
+- **Consistência:** A consistência na indentação é muito importante pois garante a legibilidade e a manutenção do código. Quando nós desenvolvedores seguimos as mesmas regras de indentação, o código torna-se mais fácil de ler e entender. Isso é especialmente importante em projetos colaborativos, pois lá é onde múltiplos desenvolvedores trabalham no mesmo código.
 
 
 
@@ -239,10 +239,6 @@ Evite comentários que apenas repetem o que o código já está explicando. Come
 De acordo com  Robert C. Martin escritor do livro Clean Code, "Comentários são desnecessários se o código está bem escrito. Clareza e legibilidade deve estar na linha de código e não nos comentários."
 
 ###### "Se nossas linguagens de programação fossem expressivas o suficiente ou se tivéssemos o talento para manipular com destreza tais linguagens de modo a expressar nossa intenção, não precisaríamos de muitos comentários. - Martin, Robert​​."​​.
-
-
-Por este motivo também nós evitamos comentários que apenas repetem o que o código já está explicando. Comentários que descrevem o óbvio poluem o código e dificultam a manutenção.
-
 
 
 
@@ -433,13 +429,13 @@ Os comentários também são muito importantes para o algoritmo, já que explica
 
 #### 5.2 Livros para Sugestão:
 
-- **"O livro Código Limpo: Habilidades Práticas do Agile Software - MARTIN, Robert."**
+- **"O livro Código Limpo: Habilidades Práticas do Agile Software - MARTIN, ROBERT."**
 
 Este livro foca em práticas e princípios para escrever código limpo e de fácil manutenção. Ele cobre temas como a importância de nomes claros, simplicidade, refatoração, testes e boas práticas de design. Ideal para desenvolvedores que desejam melhorar a qualidade do seu código e seguir metodologias ágeis.
 
-- **"Arquitetura Limpa: o Guia do Artesão Para Estrutura e Design de Software - Kevlin Henney."**
+- **"Arquitetura Limpa: o Guia do Artesão Para Estrutura e Design de Software - MARTIN, ROBERT."**
 
-Embora frequentemente atribuído a Robert C. Martin, este livro é na verdade escrito por Martin e não por Kevlin Henney. Ele explora princípios de arquitetura de software, discutindo como estruturar sistemas de maneira que sejam robustos, escaláveis e de fácil manutenção. Aborda temas como a separação de preocupações, design orientado a componentes e padrões de arquitetura.
+Ele explora princípios de arquitetura de software, discutindo como estruturar sistemas de maneira que sejam robustos, escaláveis e de fácil manutenção. Aborda temas como a separação de preocupações, design orientado a componentes e padrões de arquitetura.
 
 
 - **"Entendendo Algoritmos: Um Guia Ilustrado Para Programadores e Outros Curiosos - Aditya BhargavaAditya Bhargava"** 
