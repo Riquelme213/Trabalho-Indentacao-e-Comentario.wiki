@@ -1,6 +1,6 @@
 # Indentação e Comentários em Python
 ## Descrição
-Este repositório contém o trabalho sobre boas práticas de indentação e comentários em Python, elaborado pelo Grupo 2 da Turma ATT do curso de Desenvolvimento de Sistemas na escola técnica Proz Educação.
+Este repositório contém o trabalho sobre boas práticas de indentação e comentários em Python proposto pelo professor Juliano Silva. Elaborado pelo Grupo 2 da Turma ATT do curso de Desenvolvimento de Sistemas na escola técnica Proz Educação.
 ## 📋 Sumário
 
 1. Introdução
@@ -76,7 +76,7 @@ Usar espaços pode garantir que a indentação seja exibida da mesma forma em qu
 Tabs: Usar tabs permite que cada desenvolvedor configure o editor para exibir o código com a largura de tabulação que preferir. No entanto, pode levar a inconsistências se os editores não estiverem configurados corretamente.
 
 
-A seguir um exemplo de como você poder configurar a quantidade de espaços você dar utilizando a tecla TAB no Visual Studio Code.
+A seguir um exemplo de como você pode configurar a quantidade de espaços quando utilizar a tecla TAB no Visual Studio Code.
 
 ## File > Preferences > Settings
 ![Print Tab Size](https://github.com/Riquelme213/Trabalho-Indentacao-e-Comentario/assets/172221396/1e918972-c47e-4c14-b328-ea3ee5ef2557)
